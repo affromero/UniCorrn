@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unicorrn"
+version = "0.1.0"
+description = "UniCorrn: Unified Correspondence Transformer Across 2D and 3D (CVPR 2026)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["unicorrn*"]
+exclude = ["tests*", "notebooks*", "benchmarks*", "scripts*", "assets*", "configs*", "data*"]
